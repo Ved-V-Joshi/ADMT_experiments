@@ -45,7 +45,7 @@ def load_data(dataframes, output_dir):
 
 
 def main():
-    # Clear previous log
+    
     with open(LOG_FILE, "w") as logf:
         logf.write(f"ETL LOG STARTED {datetime.now().isoformat()}\n")
     dataframes = extract_csv_files(DATA_DIR)
